@@ -1,0 +1,6 @@
+{
+  "name": "ETERNITY",
+  "description": "A luxury kinetic sculpture of five nested glossy glass and iridescent chrome rings rotating in harmony with rainbow chromatic dispersion and soft bloom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
